@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-demo",
+  "version": "1.0.0",
+  "description": "Node.js project for Jenkins",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/test.js"
+  },
+  "author": "Nijanand",
+  "license": "ISC"
+}
